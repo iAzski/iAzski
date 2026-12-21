@@ -8,6 +8,10 @@ I troubleshoot mobile services at **stc** in Kuwait. I’ve worked on **Oracle E
 
 I’m interested in defensive security, especially how incident responders use timing and network evidence to distinguish a service fault from suspicious activity.
 
+## Languages
+
+`C`　`C++`　`Java`　`Python`　`SQL`
+
 ### `~/lab`　Interactive projects
 
 [Try all four demos in your browser](https://iazski.github.io/#lab), including a login analyzer that flags repeated failures followed by a successful sign-in using fictional events.
