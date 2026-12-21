@@ -1,7 +1,9 @@
 <svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" width="1080" height="300" viewBox="0 0 1080 300">
 <title>Aziz — Kuwait network lab</title>
 <defs>
-<linearGradient id="sun" x2="0" y2="1"><stop stop-color="#f7f7f7"/><stop offset="1" stop-color="#686868"/></linearGradient>
+<linearGradient id="sun" x2="0" y2="1"><stop stop-color="#ffda88"/><stop offset=".38" stop-color="#ff884e"/><stop offset=".68" stop-color="#fa4564"/><stop offset="1" stop-color="#c03264"/></linearGradient>
+<linearGradient id="fuji" x2="0" y2="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(0 70) scale(1 165)"><stop stop-color="#a57cbc"/><stop offset=".42" stop-color="#515499"/><stop offset="1" stop-color="#192448"/></linearGradient>
+<linearGradient id="snow" x2="1" y2=".3"><stop stop-color="#fff4e1"/><stop offset=".6" stop-color="#fffafa"/><stop offset="1" stop-color="#c4cdfd"/></linearGradient>
 <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#303030"/></pattern>
 <style>@media (prefers-reduced-motion:no-preference){.packet{animation:flow 6s linear infinite}}@keyframes flow{to{stroke-dashoffset:-360}}</style>
 <path id="petal" d="M0 0Q-6-5-1.4-9L0-7.6 1.4-9Q6-5 0 0"/>
@@ -30,8 +32,10 @@
 <rect x="460" width="620" height="300" fill="url(#grid)"/>
 <circle cx="822" cy="138" r="112" fill="url(#sun)"/>
 <path stroke="#101010" stroke-width="5" d="M705 118h234m-234 15h234m-234 17h234m-234 20h234m-234 22h234"/>
-<path fill="#242424" stroke="#939393" stroke-width="2" d="M460 244L620 196 694 163 755 116 794 71 835 71 878 126 937 169 1082 223V305H460Z"/>
-<path fill="#ffffff" d="M754 117L794 71H835L878 126 835 96 848 127 819 99 810 120 805 95 765 139 787 103Z"/>
+<path fill="url(#fuji)" stroke="#a18bc1" stroke-width="2" d="M460 244L620 196 694 163 755 116 794 71 835 71 878 126 937 169 1082 223V305H460Z"/>
+<path fill="#18245a" opacity=".46" d="M820 87L835 72 878 127 937 170 1058 217 937 246 860 176 900 195 849 140 869 177 823 112Z M806 94L773 174 781 145 730 188 784 114Z"/>
+<path fill="#ffc3b3" opacity=".22" d="M793 75L756 117 695 164 645 187 730 161 714 166 765 134Z M797 99L748 168 774 144Z"/>
+<path fill="url(#snow)" d="M754 117L794 71H835L878 126 835 96 848 127 819 99 810 120 805 95 765 139 787 103Z"/>
 <path fill="#101010" d="M450 206L613 231 739 201 872 230 1005 181 1080 203V300H450Z"/>
 <g fill="#553b40" stroke="#b07979" stroke-width="1.2">
 <path d="M490 259Q523 248 516 207L508 174 515 150 493 126 458 118 428 95 464 111 498 115 524 137 549 110 559 77 586 48 566 83 558 115 539 143 530 163 541 192Q546 211 535 237L558 254 531 250 513 258Z"/>
