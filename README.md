@@ -1,6 +1,6 @@
 <img width="100%" src="https://github.com/iAzski/iAzski/raw/main/console.svg?v=fuji-sunset" alt="Aziz • Networks, code and defense • Falling cherry blossoms beside Mount Fuji at sunset" />
 
-<p align="center"><a href="https://github.com/iAzski/iAzski/blob/main/lab.py"><b>Python lab</b></a>　 /　 <a href="https://github.com/iAzski/iAzski/blob/main/test_lab.py">Tests</a>　 /　 <a href="https://www.instagram.com/iazski/">Instagram</a>　 /　 <a href="https://www.tiktok.com/@iazski">TikTok</a></p>
+<p align="center"><a href="https://iazski.github.io/"><b>Live portfolio ↗</b></a>　 /　 <a href="https://www.linkedin.com/in/abdulaziz-m-rajab/">LinkedIn</a>　 /　 <a href="https://github.com/iAzski/iAzski/blob/main/lab.py"><b>Python lab</b></a>　 /　 <a href="https://github.com/iAzski/iAzski/blob/main/test_lab.py">Tests</a>　 /　 <a href="https://www.instagram.com/iazski/">Instagram</a>　 /　 <a href="https://www.tiktok.com/@iazski">TikTok</a></p>
 
 ## Hey, I'm Aziz 👋　 أهلاً　こんにちは
 
@@ -8,7 +8,11 @@ I troubleshoot mobile services at **stc** in Kuwait. I’ve worked on **Oracle E
 
 I’m interested in defensive security, especially how incident responders use timing and network evidence to distinguish a service fault from suspicious activity.
 
-### `~/lab`　Three experiments you can run offline
+### `~/lab`　Interactive projects
+
+[Try all four demos in your browser](https://iazski.github.io/#lab), including a login analyzer that flags repeated failures followed by a successful sign-in using fictional events.
+
+**Three Python exercises you can run offline**
 
 | Command | What you’ll see |
 | :-- | :-- |
