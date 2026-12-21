@@ -1,4 +1,4 @@
-<img width="100%" src="https://github.com/iAzski/iAzski/raw/main/console.svg?v=mono" alt="Aziz • Networks, code and defense • Mount Fuji in grayscale" />
+<img width="100%" src="https://github.com/iAzski/iAzski/raw/main/console.svg?v=orange-lines" alt="Aziz • Networks, code and defense • Mount Fuji in grayscale" />
 
 <p align="center"><a href="https://github.com/iAzski/iAzski/blob/main/lab.py"><b>Python lab</b></a>　 /　 <a href="https://github.com/iAzski/iAzski/blob/main/test_lab.py">Tests</a>　 /　 <a href="https://www.instagram.com/iazski/">Instagram</a>　 /　 <a href="https://www.tiktok.com/@iazski">TikTok</a></p>
 
