@@ -1,12 +1,43 @@
-# أهلاً  ·  I'm Aziz
+<img width="100%" src="https://github.com/iAzski/iAzski/raw/main/console.svg" alt="iAzski • Networks, code and defense • Mount Fuji at sunset" />
 
-**Telecom troubleshooting & software development**  /  Kuwait
+<p align="center"><a href="https://github.com/iAzski/iAzski/blob/main/lab.py"><b>Python lab</b></a>　 /　 <a href="https://github.com/iAzski/iAzski/blob/main/test_lab.py">Tests</a>　 /　 <a href="https://www.instagram.com/iazski/">Instagram</a>　 /　 <a href="https://www.tiktok.com/@iazski">TikTok</a></p>
 
-At **stc**, I work on service issues like roaming failures and delayed verification messages. I’ve also worked on **Oracle E-Business Suite** at Aayan. Both roles taught me to start with one question. *Where did the expected behavior change?*
+## Hey, I'm Aziz 👋　 أهلاً　こんにちは
 
-I’m studying networking for the **CCNA** and exploring how to tell a security incident from an ordinary service failure.
+I troubleshoot mobile services at **stc** in Kuwait. I’ve worked on **Oracle E-Business Suite** at Aayan, and I’m now studying for the **CCNA**. My favorite problems start with something simple like *“the text arrived, but the code already expired.”*
 
-## Network notebook
+I’m interested in defensive security, especially how incident responders use timing and network evidence to distinguish a service fault from suspicious activity.
+
+### `~/lab`　Three experiments you can run offline
+
+| Command | What you’ll see |
+| :-- | :-- |
+| `subnet 192.0.2.30/27` | The exact bit where the network ends and the host begins |
+| `delay 2 134` | How a 120-second code ended up 14 seconds late |
+| `kana` | Five random Japanese digits in hiragana. Type the number you see. |
+
+```bash
+git clone https://github.com/iAzski/iAzski.git
+cd iAzski
+python lab.py subnet 192.0.2.30/27
+python lab.py delay 2 134
+python lab.py kana
+```
+
+<details>
+<summary><b>View sample output and run the tests</b></summary>
+
+```text
+Network  192.0.2.0/27   Mask  255.255.255.224
+Bits     110000000000000000000010000|11110  (network|host)
+Hosts    192.0.2.1 to 192.0.2.30  (30)
+```
+
+Use Python 3.9+ and run `python -m unittest -v` from the repository folder. All three commands use the standard library. The examples use fictional data.
+
+</details>
+
+### `~/cases`　Network notebook
 
 <details>
 <summary><strong>01 &nbsp; / &nbsp; Two devices, one switch, no reply</strong> &nbsp; · &nbsp; Subnetting</summary>
@@ -36,6 +67,30 @@ In this fictional example, a code expires after 120 seconds. All clocks use UTC.
 
 </details>
 
-## Away from the terminal
+<details>
+<summary><strong>03 &nbsp; / &nbsp; An alert points to a cloud provider</strong> &nbsp; · &nbsp; Incident triage</summary>
 
-I make short videos about desk setups and camera gear, and I’m learning Japanese. You can find me on [Instagram](https://www.instagram.com/iazski/) and [TikTok](https://www.tiktok.com/@iazski).
+A fictional login alert shows a source IP registered to a cloud provider. Does that identify who tried to sign in?
+
+**What I know.** The registration identifies the network operator. A customer workload, a shared gateway or a VPN could all produce traffic from that address.
+
+**What I’d check.** Match the UTC timestamp and request ID to sign-in logs. Compare the device, session history and authentication outcome with the account’s usual activity. Keep the operator and the person behind the event separate in the incident notes.
+
+</details>
+
+### `~/studio`　After hours
+
+I make tech videos about desk setups and camera gear. My desk has a **49″ OLED ultrawide**, a white **HYTE Y70** build and an **RTX 5070 Ti**. I’m also learning Japanese, which explains the unexpected vocabulary quiz in a networking repo.
+
+<details>
+<summary><kbd>↑ ↑ ↓ ↓ ← → ← → B A</kbd>　Unlock a bonus level</summary>
+
+**Read the last octet.** What number does `00011001` represent?
+
+<details>
+<summary>Reveal the answer</summary>
+
+**25** = 16 + 8 + 1　·　**٢٥**　·　**二十五** (にじゅうご)
+
+</details>
+</details>

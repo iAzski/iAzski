@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="300" viewBox="0 0 1080 300">
+<title>iAzski — Kuwait network lab</title>
+<defs>
+<linearGradient id="sun" x2="0" y2="1"><stop stop-color="#ffcc81"/><stop offset="1" stop-color="#ff4c16"/></linearGradient>
+<pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#303541"/></pattern>
+<style>@media (prefers-reduced-motion:no-preference){.cursor{animation:blink 1.2s steps(2,end) infinite}.packet{animation:flow 6s linear infinite}}@keyframes blink{50%{opacity:0}}@keyframes flow{to{stroke-dashoffset:-360}}</style>
+</defs>
+<rect width="1080" height="300" fill="#0b1017"/>
+<rect x="460" width="620" height="300" fill="url(#grid)"/>
+<circle cx="822" cy="138" r="112" fill="url(#sun)"/>
+<path stroke="#0b1017" stroke-width="5" d="M705 118h234m-234 15h234m-234 17h234m-234 20h234m-234 22h234"/>
+<path fill="#161e29" stroke="#ffa65a" stroke-width="2" d="M460 244L620 196 694 163 755 116 794 71 835 71 878 126 937 169 1082 223V305H460Z"/>
+<path fill="#fff2df" d="M754 117L794 71H835L878 126 835 96 848 127 819 99 810 120 805 95 765 139 787 103Z"/>
+<path fill="#0b1017" d="M450 206L613 231 739 201 872 230 1005 181 1080 203V300H450Z"/>
+<g stroke="#ff883e" fill="none"><path d="M0 262H528L575 215H716L755 254H923L994 183H1080" opacity=".5"/>
+<path class="packet" stroke-width="4" stroke-dasharray="22 338" d="M0 262H528L575 215H716L755 254H923L994 183H1080"/>
+<g fill="#ff883e"><circle cx="575" cy="215" r="5"/><circle cx="923" cy="254" r="5"/><circle cx="994" cy="183" r="5"/></g></g>
+<g font-family="monospace" font-size="20" fill="#ffa65a">
+<text x="48" y="54">aziz@kuwait ~ $ whoami</text>
+<text x="43" y="163" font-family="Arial, sans-serif" font-weight="bold" font-size="112" letter-spacing="-5" fill="#faf6ed">iAzski</text>
+<rect class="cursor" x="365" y="150" width="59" height="13" fill="#ff883e"/>
+<text x="50" y="218" fill="#d9e1e8" letter-spacing="3">NETWORKS / CODE / DEFENSE</text>
+</g></svg>
