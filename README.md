@@ -2,7 +2,7 @@
 
 <p align="center"><a href="https://iazski.github.io/"><b>Live portfolio ↗</b></a>　 /　 <a href="https://www.linkedin.com/in/abdulaziz-m-rajab/">LinkedIn</a>　 /　 <a href="https://github.com/iAzski/iAzski/blob/main/lab.py"><b>Python lab</b></a>　 /　 <a href="https://github.com/iAzski/iAzski/blob/main/test_lab.py">Tests</a>　 /　 <a href="https://www.instagram.com/iazski/">Instagram</a>　 /　 <a href="https://www.tiktok.com/@iazski">TikTok</a></p>
 
-## Hey, I'm Aziz 👋　こんにちは
+## Hey, I'm Aziz 👋 こんにちは
 
 I troubleshoot mobile services at **stc** in Kuwait. I’ve worked on **Oracle E-Business Suite** at Aayan, and I’m now studying for the **CCNA**. My favorite problems start with something simple like *“the text arrived, but the code already expired.”*
 
