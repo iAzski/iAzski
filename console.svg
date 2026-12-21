@@ -3,6 +3,7 @@
 <defs>
 <linearGradient id="sun" x2="0" y2="1"><stop stop-color="#f7f7f7"/><stop offset="1" stop-color="#686868"/></linearGradient>
 <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#303030"/></pattern>
+<style>@media (prefers-reduced-motion:no-preference){.packet{animation:flow 6s linear infinite}}@keyframes flow{to{stroke-dashoffset:-360}}</style>
 </defs>
 <rect width="1080" height="300" fill="#101010"/>
 <rect x="460" width="620" height="300" fill="url(#grid)"/>
@@ -11,6 +12,9 @@
 <path fill="#242424" stroke="#939393" stroke-width="2" d="M460 244L620 196 694 163 755 116 794 71 835 71 878 126 937 169 1082 223V305H460Z"/>
 <path fill="#ffffff" d="M754 117L794 71H835L878 126 835 96 848 127 819 99 810 120 805 95 765 139 787 103Z"/>
 <path fill="#101010" d="M450 206L613 231 739 201 872 230 1005 181 1080 203V300H450Z"/>
+<g stroke="#ff883e" fill="none"><path d="M0 262H528L575 215H716L755 254H923L994 183H1080" opacity=".5"/>
+<path class="packet" stroke-width="4" stroke-dasharray="22 338" d="M0 262H528L575 215H716L755 254H923L994 183H1080"/>
+<g fill="#ff883e"><circle cx="575" cy="215" r="5"/><circle cx="923" cy="254" r="5"/><circle cx="994" cy="183" r="5"/></g></g>
 <g font-family="monospace" font-size="20" fill="#939393">
 <text x="43" y="169" font-family="Arial, sans-serif" font-weight="bold" font-size="130" letter-spacing="-5" fill="#ffffff">Aziz</text>
 <text x="50" y="218" fill="#dadada" letter-spacing="3">NETWORKS / CODE / DEFENSE</text>
